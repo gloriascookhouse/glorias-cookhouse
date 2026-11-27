@@ -96,8 +96,7 @@
     </div>
 
     <div class="buttons" role="navigation" aria-label="Primary actions">
-      <a href="https://wolt.com/en/dnk/copenhagen/venue/glorias-cookhouse/items/hovedretter-1" target="_blank" rel="noopener">Order on Wolt</a>
-      <a href="https://www.just-eat.dk/en/menu/glorias-cookhouse" target="_blank" rel="noopener">Order on Just Eat</a>
+      <a href="Placeholder 1" target="_blank" rel="noopener">Order on Uber Eats</a>
       <a href="#" class="nav-btn" data-target="menupage">See Menu</a>
       <a href="#" class="nav-btn" data-target="reviewspage" style="background:var(--cta)">Reviews</a>
     </div>
@@ -112,11 +111,9 @@
   <section id="menupage" style="display:none">
     <h1 class="text-center">Our Menu (Bestsellers)</h1>
     <p class="note">
-      Pre-order window: Customers may place orders from 10 a.m. to 6 p.m. the previous day.<br>
-      Collection window: Orders ready for collection between 5 p.m. and 8 p.m., Monday–Sunday.<br>
-      This structure allows proper planning and fresh ingredients.<br>
-      Gloria’s Cookhouse offers halal food, portions from 650g, and catering + bulk orders (please give one week’s notice).<br>
-      The minimum order is 299 DKK.
+      Pre-order window: Customers may place orders by calling this number - +4591673068 from 10 a.m. to 4 p.m. Monday - Saturday.<br>
+      Gloria’s Cookhouse offers halal food and bulk orders (please give at least 72hrs notice).<br>
+      The minimum order is 349 DKK.
     </p>
 
     <div class="gallery" id="gallery">
@@ -213,7 +210,17 @@
         <img src="food4.jpg" alt="Beef kebabs">
         <p>African beef kebabs — 399 DKK</p>
       </div>
-    </div>
+    </div>  
+    
+    <div class="gallery-item" onclick="openItemModal(25)">
+        <img src="food25.jpg" alt="Scotch eggs">
+        <p>Crispy Scotch eggs (4 per serving) — 499 DKK </p>
+      </div>
+    <div class="gallery-item" onclick="openItemModal(26)">
+        <img src="food26.jpg" alt="Puff Puff">
+        <p> Nigerian Puff Puff (Golden balls) — 399 DKK </p>
+      </div>
+      
 
     <div class="center" style="margin:18px 0">
       <button class="btn secondary" onclick="showPage('frontpage')">Back</button>
@@ -270,7 +277,6 @@
       <div id="checkout-items" style="margin-bottom:12px"></div>
       <p><strong>Subtotal: </strong><span id="checkout-subtotal">0 DKK</span></p>
       <p><strong>Total: </strong><span id="checkout-total">0 DKK</span></p>
-      <p class="note">You can also order via Wolt or Just Eat — ordering directly on our site gives 10% off pickup orders.</p>
 
       <form id="checkout-form" onsubmit="event.preventDefault(); confirmOrder();">
         <div class="form-row">
